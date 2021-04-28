@@ -26,5 +26,5 @@ Before submitting a pull request ensure you have done the following:
 2. Create a new branch: ```git checkout -b my-branch-name```
 3. Make your changes
 4. Push to your fork and submit a pull request
-5. Ensure the continuous integration actions give you a green check.
+5. Ensure the continuous integration action gives you a green check.
 6. Await approval.
