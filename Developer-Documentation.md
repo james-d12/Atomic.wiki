@@ -2,10 +2,12 @@
 This page goes over any required information for new developers / contributors to the project.
 
 ## Folder Structure
+- **cmake/**: This is where any utility cmake files are kept. 
+- **docs/**: This is where the documentation is kept for Atomic (Reference and Regular Documentation). 
+- **example/**: This is where all the example related files are located for Atomic.
 - **include/**: This is where all the actual *.hpp files are located for Atomic.
 - **tests/**: This is where all the test related files are located for Atomic.
-- **example/**: This is where all the example related files are located for Atomic.
-- **docs/**: This is where the documentation is kept for Atomic (Reference and Regular Documentation). 
+- **other/**: This is where any other data is kept like images. 
 
 ## Coding Style: 
 The coding style is as follows:
