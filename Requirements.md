@@ -10,6 +10,8 @@ Atomic has been tested on the following compilers:
 - **MSVC**: Has been tested on MSVC version 14.
 
 ## Standard
+
+Atomic has been tested on the following standards:
 - **C++14**: Has been tested on the C++ 14 standard.
 - **C++17**: Has been tested on the C++ 17 standard.
 - **C++20**: Has been tested on the C++ 20 standard.
