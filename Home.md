@@ -6,6 +6,7 @@
 * [Features](https://github.com/james-d12/Atomic/wiki/Features)
 * [Requirements](https://github.com/james-d12/Atomic/wiki/Requirements)
 * [Installation & Usage](https://github.com/james-d12/Atomic/wiki/Installation-&-Usage)
+* [License](https://github.com/james-d12/Atomic/wiki/License)
 
 **Contributor/Developer:**
 * [Testing](https://github.com/james-d12/Atomic/wiki/Testing)
