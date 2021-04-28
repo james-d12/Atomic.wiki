@@ -1,6 +1,4 @@
-## Coding Style: 
-
-### Code
+## Code
 - **Functions**: are named using 'snake_case' e.g. (my_function)
 - **Classes & Structs**: are named using 'snake_case' e.g. (my_class)
 - **Variables**: are named using 'snake_case' e.g. (my_variable)
@@ -9,7 +7,7 @@
 - **Namespaces**: are named in all lowercase letters in one word e.g. (mynamespace)
 - **Template Parameters**: are named in all capital letters e.g. (template<typename<T>>)
 
-### File
+## File
 - **Name**: are named using 'snake_case' e.g. (my_file)
 - **Extension**: 
   - **.hpp**: When the definition and declaration are in the same file.
