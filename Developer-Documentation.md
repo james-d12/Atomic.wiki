@@ -11,10 +11,10 @@ This page goes over any required information for new developers / contributors t
 The coding style is as follows:
 
 ### Naming
-- **Functions**: Functions are named using 'snake_case' e.g. (calculate_dot_product)
-- **Classes & Structs**: Classes & Structs are named using 'snake_case' e.g. (line_segment)
-- **Variables**: Variables are named using 'snake_case' e.g. (my_variable)
-- **Constants**: Constants are named using all capital letters e.g. (MY_CONSTANT)
-- **Enums**: Enumerations are named with 'PascalCase' e.g. (MyEnum)
-- **Namespaces**: Namespaces are named in all lowercase letters in one word e.g. (mynamespace)
-- **Template Parameters**: Template Parameters are named in all capital letters e.g. (template<typename<T>>)
+- **Functions**: are named using 'snake_case' e.g. (calculate_dot_product)
+- **Classes & Structs**: are named using 'snake_case' e.g. (line_segment)
+- **Variables**: are named using 'snake_case' e.g. (my_variable)
+- **Constants**: are named using all capital letters e.g. (MY_CONSTANT)
+- **Enums**: are named with 'PascalCase' e.g. (MyEnum)
+- **Namespaces**: are named in all lowercase letters in one word e.g. (mynamespace)
+- **Template Parameters**: are named in all capital letters e.g. (template<typename<T>>)
