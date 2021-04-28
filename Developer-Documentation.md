@@ -16,3 +16,8 @@
 - **Enums**: are named with 'PascalCase' e.g. (MyEnum)
 - **Namespaces**: are named in all lowercase letters in one word e.g. (mynamespace)
 - **Template Parameters**: are named in all capital letters e.g. (template<typename<T>>)
+
+## Contributing: 
+
+To contribute please read the [contributing](https://github.com/james-d12/Atomic/blob/docs-maintenance/CONTRIBUTING.md) guidelines.
+
