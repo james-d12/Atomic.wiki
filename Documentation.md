@@ -1,0 +1,1 @@
+Documentation for Atomic is generated using my custom tool [Dokky](https://github.com/james-d12/Dokky). You can view the current document deployment [here](https://james-d12.github.io/Atomic/)
