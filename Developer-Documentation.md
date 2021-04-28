@@ -12,7 +12,7 @@ The coding style is as follows:
 
 ### Naming
 - **Functions**: Functions are named using 'snake_case' e.g. (calculate_dot_product)
-- **Classes**: Classes are named using 'snake_case' e.g. (line_segment)
+- **Classes & Structs**: Classes & Structs are named using 'snake_case' e.g. (line_segment)
 - **Variables**: Variables are named using 'snake_case' e.g. (my_variable)
 - **Constants**: Constants are named using all capital letters e.g. (MY_CONSTANT)
 - **Enums**: Enumerations are named with 'PascalCase' e.g. (MyEnum)
