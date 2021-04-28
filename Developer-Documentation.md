@@ -1,6 +1,3 @@
-# Overview
-This page goes over any required information for new developers / contributors to the project.
-
 ## Folder Structure
 - **cmake/**: This is where any utility cmake files are kept. 
 - **docs/**: This is where the documentation is kept for Atomic (Reference and Regular Documentation). 
