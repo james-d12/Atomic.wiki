@@ -21,7 +21,7 @@
 
 ## Usage
 
-Using Atomic is as easy as including any of the header files and using any of the tools provided by the library. There are plenty of example files located in the ```example/``` folder.
+Using Atomic is as easy as including any of the header files and using any of the tools provided by the library. There are plenty of example files located in the [example](https://github.com/james-d12/Atomic/tree/main/example) folder.
 
 Below is a small example of using Atomic's linear algebra components in an application:
 
