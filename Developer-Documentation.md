@@ -10,7 +10,6 @@ This page goes over any required information for new developers / contributors t
 - **other/**: This is where any other data is kept like images. 
 
 ## Coding Style: 
-The coding style is as follows:
 
 ### Naming
 - **Functions**: are named using 'snake_case' e.g. (calculate_dot_product)
