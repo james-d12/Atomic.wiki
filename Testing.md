@@ -1,5 +1,5 @@
 ## Unit Testing
-Atomic uses [**catch2**](https://github.com/catchorg/Catch2) for unit testing. If you want to contribute please make yourself familar with it by reading their [documentation](https://github.com/catchorg/Catch2/blob/devel/docs/tutorial.md#top)
+Atomic uses [**catch2**](https://github.com/catchorg/Catch2) for unit testing. If you want to contribute please make yourself familar with it by reading their [documentation](https://github.com/catchorg/Catch2/blob/devel/docs/tutorial.md#top).
 
 If you are a contributor and are submitting a pull request, ensure you also have any unit tests present as well. These unit tests should test the individual functionality of your pull requests. For bug fixes, please create a test that checks the bug and shows that your code is making it pass.
 
