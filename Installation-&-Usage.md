@@ -1,13 +1,11 @@
 ## Installation
 
 ### Terminal
-
 1. Open a terminal program such as powershell, the command prompt, or any other terminal application.
 2. Run ```git clone https://github.com/james-d12/Atomic.git```
 3. Copy the ```Atomic/include``` folder to the C++ project you wish to use it with.
 4. Include the ```atomic.hpp``` file in any of your project files that you wish to use Atomic with.
 5. Compile your code as normal.
-6. Done!
 
 ### Web
 1. Go to https://github.com/james-d12/Atomic
@@ -16,8 +14,8 @@
 4. Copy the ```Atomic/include``` folder to the C++ project you wish to use it with.
 5. Include the ```atomic.hpp``` file in any of your project files that you wish to use Atomic with.
 6. Compile your code as normal.
-7. Done!
 
+--- 
 
 ## Usage
 
