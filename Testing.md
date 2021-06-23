@@ -20,6 +20,40 @@ TEST_CASE("Fixed Sized Vector Addition - Integer Cumulative", "[fixed-vector][ad
     REQUIRE(typeid(res2) == typeid(exp));
 }
 ```
+---
 
 ## Integration Testing
 Atomic uses [GitHub Actions](https://docs.github.com/en/actions) for Integration Testing. Any pull requests must pass all of the integration testing before they can be reviewed for merging. 
+
+It currently has the following workflows (development branch)
+
+```
+├── .github/
+|   └──workflows/linux.yml 
+|   └──workflows/windows.yml
+|   └──workflows/macintosh.yml
+|   └──workflows/clang-format.yml
+|   └──workflows/cppcheck.yml
+|   └──workflows/check.yml
+|   └──workflows/clang-tidy.yml
+|   └──workflows/security.yml
+|   └──workflows/release.yml
+|   └──workflows/coverage.yml
+|   └──workflows/documentation.yml
+```
+
+- ```linux.yml```: Builds Atomic and Tests on various Linux configurations. 
+- ```windows.yml```: Builds Atomic and Tests on various Windows configurations.
+- ```macintosh.yml```: Builds Atomic and Tests on various Macintosh configurations.
+- ```clang-format.yml```: Runs Clang-Format analysis on Atomic code.
+- ```cppcheck.yml```: Runs Cpp-Check static analysis on Atomic code.
+- ```check.yml```: Runs some custom checks on Atomic code like license and header guard checks.
+- ```clang-tidy.yml```: Runs Clang-Tidy static analysis on Atomic code.
+- ```security.yml```: Runs Security checks on Atomic code.
+- ```release.yml```: Creates automated releases for specific branches.
+- ```coverage.yml```: Create Code coverage reports by running tests with gcov.
+- ```documetation.yml```: Creates documentation for Atomic using Dokky.
+
+
+
+
